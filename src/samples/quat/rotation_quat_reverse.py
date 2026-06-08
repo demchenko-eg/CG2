@@ -1,9 +1,9 @@
 import numpy as np
 
-from math.Mat4x4 import Mat4x4
-from math.Quaternion import Quaternion
-from math.Vec3 import Vec3
-from math.utils_matrix import is_same_matrix
+from src.math.Mat4x4 import Mat4x4
+from src.math.Quaternion import Quaternion
+from src.math.Vec3 import Vec3
+from src.math.utils_matrix import is_same_matrix
 
 if __name__ == '__main__':
 
